@@ -11,8 +11,14 @@
     <h1>Quiz results</h1>
     <div id="output"></div>
     <script>
+        let name = String(prompt("Enter your name: "));
         let score = parseInt(prompt("Enter your score out of 10: "));
         let outputDiv = document.getElementById("output");
+        if (score >= 8) {
+            outputDiv.innerHTML = "Congratulations on passing the quiz!";
+        } else {
+            outputDiv.innerHTML = "Let's try again!";
+        }
     </script>
 </body>
 </html>
