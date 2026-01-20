@@ -8,20 +8,11 @@
     <script src="script.js" defer></script>
 </head>
 <body>
+    <h1>Quiz results</h1>
     <div id="output"></div>
     <script>
-        function displayScore(score) {
-            if (score >= 8) {
-                return "Congratulations on passing the quiz!";
-            } else {
-                return "Let's try again!";
-            }
-        }
-
-        const name = "Alice";
-        const score = 9;
-        const message = `Hello, ${name}! Your score is ${score}. ${displayScore(score)}`;
-        document.getElementById('output').innerText = message;
+        let score = parseInt(prompt("Enter your score out of 10: "));
+        let outputDiv = document.getElementById("output");
     </script>
 </body>
 </html>
