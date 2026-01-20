@@ -8,7 +8,13 @@
     * Display message: "Let's try again!"
     * Transition back to first page of quiz.
 
-
+# Steps to take:
+1. Create a list of employee names
+2. Create a corresponding list of scores for the employees
+3. Loop through the scores list
+4. If the score list per individual employee is 8 and above then print "Congratulations on passing the quiz!"
+5. Else, print the message "Let's try again!"
+6. Return to first page of quiz.
 
 
 
